@@ -1,0 +1,1 @@
+# Install-Lyrion-Media-Server-LMS-with-waveinput-on-Synology-DSM-7.x
